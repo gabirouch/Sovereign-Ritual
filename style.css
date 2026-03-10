@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;1,300&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<title>SOVEREIGN RITUAL</title>
+</head>
+<body>
+<div class="container">
+<nav>
+<a href="#">MANIFESTO</a>
+<a href="#">EDITIONS</a>
+<a href="#">CONTACT</a>
+</nav>
+<main>
+<h1>SOVEREIGN RITUAL</h1>
+<p class="manifesto">Excess is common. Exclusivity is a silence.</p>
+<a href="#" class="btn-reserva">PRIVATE RESERVE</a>
+</main>
+</div>
+</body>
+</html>
+body, html {
+margin: 0; padding: 0; height: 100%;
+background-color: #0a0a0a;
+color: #c5a059;
+font-family: 'Cormorant Garamond', serif;
+display: flex; justify-content: center; align-items: center; text-align: center;
+}
+.container { width: 100%; }
+nav a {
+color: #c5a059; text-decoration: none;
+margin: 0 20px; letter-spacing: 3px; font-size: 0.9rem;
+}
+h1 { font-size: 4rem; letter-spacing: 12px; margin: 20px 0; font-weight: 300; }
+.manifesto { font-style: italic; letter-spacing: 2px; margin-bottom: 40px; font-size: 1.2rem; }
+.btn-reserva {
+border: 1px solid #c5a059; padding: 15px 40px;
+color: #c5a059; text-decoration: none;
+transition: 0.5s; letter-spacing: 2px; font-size: 0.8rem;
+}
+.btn-reserva:hover { background-color: #c5a059; color: #0a0a0a; }
